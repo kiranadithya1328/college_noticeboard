@@ -1,0 +1,44 @@
+body{margin:0;font-family:poppins;background:#f4f7fb}
+
+.top-header{
+background:white;
+padding:20px 40px;
+box-shadow:0 6px 20px rgba(0,0,0,.1);
+}
+
+.brand-box{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.brand-logo{
+width:75px;
+height:75px;
+border-radius:50%;
+border:4px solid #2563eb;
+}
+
+.brand-text h1{color:#1e40af;margin:0}
+.brand-text h2{color:#2563eb;margin:0}
+
+.menu{
+margin-top:15px;
+display:flex;
+gap:20px;
+}
+
+.menu a{
+text-decoration:none;
+font-weight:600;
+color:#333;
+}
+
+.menu a:hover{color:#2563eb}
+
+.page-banner{
+background:linear-gradient(135deg,#2563eb,#1e40af);
+padding:60px;
+color:white;
+text-align:center;
+}
